@@ -1,4 +1,9 @@
 """
+This is a modified version of prodigy_lig main file that analyzes an entire folder of PDBs, not just one
+To use, place prodigy_lig.py into:
+    prodigy-lig-main>src>
+
+
 Calculate the Binding Affinity score using the PRODIGY-LIG model
 prodigy_lig dependes on biopython for the structure manipulations
 and only requires a single structure file (in mmCIF or PDB format)
@@ -14,6 +19,7 @@ papers:
 1. https://doi.org/10.1093/bioinformatics/bty816
 2. https://doi.org/10.1007/s10822-017-0049-y
 """
+
 
 from os.path import basename, splitext
 import os

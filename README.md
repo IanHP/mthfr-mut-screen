@@ -8,9 +8,3 @@ a = deciding which mutations and creating MD simulations.
 b = simple MD simulation analysis. RMSF, RMSD, H-bond distance, ligand distance
 c = more complex MD simulation analysis. Common frame interactions, free energy calc.
 
-
-Common_pose: allows determination of common poses, then analysis of present interactions (comes from discovery studio output)
-Prodigy: allows running of prodigy-lig and analysis, which predicts deltaG of ligand-protein interaction
-
-distance_hbond: allows finding distance between two atoms and strength of H-bonds
-rmsx: allows finding RMSD and RMSF of trajectory
