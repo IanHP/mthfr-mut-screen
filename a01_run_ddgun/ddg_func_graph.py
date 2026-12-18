@@ -248,4 +248,4 @@ if __name__ == "__main__":
     else:
         rg = (float(start), float(end))
     
-    create_csv(inp, inp2, roll, rg)
+    create_ddg_func_graph(inp, inp2, roll, rg)
