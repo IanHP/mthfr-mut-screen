@@ -10,7 +10,6 @@ c = more complex MD simulation analysis. Common frame interactions, free energy 
 
 
 Common_pose: allows determination of common poses, then analysis of present interactions (comes from discovery studio output)
-Create_MD: the general files requires to run NAMD simulation, and scripts to help setup pdb/psf
 HBond_analysis: allows finding all H-bond across trajectories
 ligand_pocket_distance: allows finding distance between pocket and ligand
 MD_analysis_prep: scripts that help with setting up MD outputs for analysis
