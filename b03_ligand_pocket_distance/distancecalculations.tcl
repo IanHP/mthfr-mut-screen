@@ -1,6 +1,4 @@
 # Contact for residue
-# Sema Zeynep Yılmaz 26.10.22
-#PR65 başlangıç yapısı
 #MolID 0
 # CA distance measure script
 # between two residue through trajectory

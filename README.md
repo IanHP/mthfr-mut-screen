@@ -10,9 +10,6 @@ c = more complex MD simulation analysis. Common frame interactions, free energy 
 
 
 Common_pose: allows determination of common poses, then analysis of present interactions (comes from discovery studio output)
-HBond_analysis: allows finding all H-bond across trajectories
-ligand_pocket_distance: allows finding distance between pocket and ligand
-MD_analysis_prep: scripts that help with setting up MD outputs for analysis
 Prodigy: allows running of prodigy-lig and analysis, which predicts deltaG of ligand-protein interaction
 
 distance_hbond: allows finding distance between two atoms and strength of H-bonds
